@@ -1,18 +1,18 @@
 # Apex GT3 Racing
 
-GT3 circuit racing simulation for Windows (**v2.0.0 - APEX EVOLUTION**). Download the latest build from [Releases](../../releases).
+GT3, Hypercar & Prototype circuit racing simulation for Windows (**v3.0.0 — APEX OVERDRIVE**). Download the latest build from [Releases](../../releases).
 
-## What's New in v2.0.0 — APEX EVOLUTION
-- **Ranked Competitive Ecosystem**: 17 Skill Divisions (Bronze I to Apex Legend), pairwise Elo Driver Rating (DR), Safety Rating (SR Grades E-S), 3-race Placement calibration, and Live Race Steward incident monitoring.
-- **5 Competitive Modes**:
-  - **Daily Ranked Races** (Sprint Qualifier, GT3 Feature, Pit Strategy Endurance) with **1-Lap Qualifying**, Mid-Grid, or Back-of-Grid starts
-  - **Unrated Open Series** (zero DR risk, gentle SR warmup)
-  - **Championship Cups** (4 multi-round 3-race GT3 championships)
-  - **Time Trial** (12 circuits, 5 medal tiers up to Apex)
-  - **Online Ranked Multiplayer** (Lobby Ranked toggle + driver rank tags + multiplayer DR/SR)
-- **Broadcast HUD & Proximity Radar**: Live Steward incident feed, projected DR indicator, and side-by-side Proximity Radar.
-- **Next-Gen Visual Overhaul**: Filmic post-processing (speed blur, chromatic aberration, occluded anamorphic sun glare, split-tone grade), golden-hour sky corona, wet asphalt mirror puddles, titanium sparks, volumetric headlight beams, and rank-lit 3D showroom studio.
-- **Bilingual UI**: Full English and Vietnamese localization (`Settings > Gameplay > Language`).
+## What's New in v3.0.0 — APEX OVERDRIVE
+- **22-Car Roster & 3D Vehicle Overhaul**:
+  - **5 Rarity Tiers** (`Common` -> `Rare` -> `Epic` -> `Legendary` -> `Apex Mythic`) & **3 Competitive Classes** (`GT3`, `HYPERCAR`, `APEX MYTHIC`).
+  - **10 New Machines**: 3 GT3 Evos (`Tempest R8 Evo`, `Corsair GT3 Evo`, `Nemesis F6 Evo`), 4 Le Mans Hypercars (`Valkyra 499 LMH`, `Solaris 963 LMDh`, `Zenith V12 LMH`, `Aether 010 LMH`), and 3 Apex Mythic Prototypes (`Hyperion V12 AMR`, `Valhalla Apex-R`, `Sovereign Zero-Zero`).
+  - **3 New 3D Chassis Archetypes** (`gt3_evo`, `lmh_hypercar`, `track_mythic`), 2 new alloy rim styles (`Aero Turbofan`, `Deep Forged Y-Spoke`), 3 exotic paint finishes (`Forged Carbon`, `Chameleon`, `Liquid Chrome`), dynamic `ActiveWing` (Airbrake / DRS), and titanium downshift exhaust flames.
+- **Apex Car Vault (Gacha) & 5-Act 3D Cutscenes**:
+  - Unlock cars using **CR** and **Spin Tickets** earned cleanly from Ranked, Unrated, Cups, Time Trial, and Career races.
+  - **3 Crate Banners** (`Apex Standard Crate`, `Le Mans Hypercar Vault`, `Apex Mythic Prototype`), soft + hard pity counters (`5 / 15 / 35`), duplicate scrap CR refunds, Direct Forge in Garage, and **5-act 3D reveal cutscenes** with soft Fresnel beam lighting, orbital plasma rings, particle sparks, and tier-upgrade fake-out reveals.
+- **3D Map Overhaul & Iconic Hero Landmarks (All 12 Circuits)**:
+  - Upgraded **Pit Complex** (cantilevered awning + LED light bars, 4-story glass Race Control Tower, 18 m `"S/F"` Timing Pylon, Warren-truss Start/Finish gantry, Paddock Team Transporters), **Grandstands 2.0** (truss roof ribs, windbreaks, LED Jumbotrons, flagpoles), **Warren-Truss Glass Footbridges**, elevated **Marshal Towers**, and trackside rock MultiMeshes.
+  - Unique **Hero Landmarks** on every circuit: Le Mans **Giant Tire Arch Bridge** & rotating **Illuminated Ferris Wheel**, Nürburgring **Medieval Hilltop Keep** & **Eifel Telemetry Mast**, Long Beach **Convention Rotunda Dome** & **Downtown Skyline**, Porto Azzurro **Harbour Lighthouse**, Sebring **WWII Airfield Control Tower & Quonset Hangars**, Spa & Ardenwald **Horizon Wind Turbines**, Dune Valley **Solar Twist Spire**, High Speed Ring **Speedbowl Sky-Saucer**, and more.
 
 Unzip `ApexGT3-public.zip` and run `ApexGT3.exe` (auto-updates from GitHub Releases on launch).
 
