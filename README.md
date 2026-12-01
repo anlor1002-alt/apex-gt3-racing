@@ -1,18 +1,25 @@
 # Apex GT3 Racing
 
-GT3, Hypercar & Prototype circuit racing simulation for Windows (**v3.1.0 — WORLD ARCHITECT**). Download the latest build from [Releases](../../releases).
+Competitive GT3, LMH/LMDh & Prototype sim-cade endurance racing built in Godot 4 Vulkan Forward+.
 
-## What's New in v3.1.0 — WORLD ARCHITECT
-- **Deep 3D Map Models & Procedural Architecture Overhaul (All 12 Circuits)**:
-  - Rebuilt procedural PBR materials & shaders (`track_structure`, `track_building`, `track_foliage`, `track_terrain`) adding mortared ashlar stonework, curtain-wall glass reflections, architectural trims, multi-species foliage (`conifer`, `oak`, `cypress`, `stone pine`, `coastal palm`), trackside bushes, paddock vehicles, TV broadcast OB trucks, corner braking chevrons, and floodlit buttressed grandstands.
-  - Upgraded **Hero Landmarks 2.0** across all 12 circuits: Nürburgring Hilltop Ashlar Fortress & Eifel Village Cottages, Le Mans 20-segment Tire Arch Bridge & Illuminated 24H Ferris Wheel, Long Beach 12-Tower Reflective Glass Skyline & Convention Rotunda, Porto Azzurro Candy-Striped Stone Lighthouse & Marina Yachts, Sebring WWII Airfield Tower & Twin Hangars with vintage aircraft, Dune Valley 64m Twisted Solar Spire & Oasis, and more.
-- **22 Bespoke Per-Car Realistic Cockpits**:
-  - Every car in the 22-car roster now features a distinct interior architecture (`gt3_front_gt`, `gt3_mid_italian`, `gt3_evo_track`, `lmh_hypercar`, `apex_mythic`), custom steering wheel (`0..5`: Rectangular GT3, Round Suede, Open Yoke, Flat-Bottom Italian D-Wheel with tricolore crest & Manettino, LMH Butterfly with thumb encoders, and Mythic Forged-Carbon Skeleton), 5 DashDisplay HUD themes, Forged Carbon / Alcantara / 2x2 Twill shaders, custom roll cages, FIA driver window safety nets, team windscreen sunstrips, and smoked optical HUD combiners on Mythic prototypes.
-- **Photorealistic Rain Windscreen**:
-  - Aerodynamic speed-driven stick-slip curved teardrop rivulets with trailing micro-beads, organic surface-tension raindrops, convex optical lens refraction with dark upper TIR rim & lower caustic glints, active pushed-water meniscus ridge along the sweeping wiper blade, and crisp swept clarity vs frosted wet haze outside the wiper arc.
+## Latest Release: v3.2.0 — PHOTOREALISM ARCHITECT
+
+- **Botanical Foliage & 3D Trackside Verges**:
+  - Multi-species alpha-cutout leaf/needle foliage (`256x256` botanical atlas) with directional subsurface backlighting and volumetric overlapping spruce, oak, cypress, stone pine & palm silhouettes across all non-city circuits.
+  - Localized multi-sector 3D trackside grass tufts (`TracksideGrass`) lining corners and barriers without performance regression.
+- **Laser-Scanned Asphalt, Architecture & Landmarks**:
+  - Crushed-mineral high-frequency asphalt micro-normals (`track_asphalt.gdshader`), weathered stone masonry + concrete formwork tie-hole walls, parallax 3D office/skyscraper curtain-wall interiors, concrete rear grandstand pilasters, and sculpted tapered V-hull luxury motor yachts at Porto Azzurro.
+- **Photorealistic Bespoke Cockpits (22 Profiles × 5 Architectures)**:
+  - Micro-normal PBR surfaces for weave carbon fiber, brushed billet aluminum, forged carbon, Nomex/Alcantara rims with grazing sheen, smooth 14-side roll cages with FIA padding collars, slim charcoal-black 13mm woven FIA window nets, articulated carbon-knuckle racing gloves, and balanced shadowless cabin bounce fill (`CabinBounceLight`).
+- **Broadcast Motorsport DashDisplay & Optical Rain Glass**:
+  - Bold motorsport HUD typography, live delta bar, thermal tyre carcass cards, ERS SOC charge gauge & Active Aero indicators.
+  - Crystalline convex water-bead lensing, upper sky-dome Fresnel reflection, focused bottom caustics, and outer-perimeter optical bokeh mist outside the wiper sweep.
 - **Promo Showcase Trailer**:
-  - Attached directly in Releases (`ApexGT3_v31_Trailer_1080p.mp4` — 1080p Vulkan Forward+ showcase of all circuits, bespoke cockpits, heavy rain physics, and Mythic Car Vault reveals).
+  - Attached directly in Releases (`ApexGT3_v32_Trailer_1080p.mp4` — 1080p Vulkan Forward+ showcase).
+
+## Download & Play (Windows x64)
 
 Unzip `ApexGT3-public.zip` and run `ApexGT3.exe` (auto-updates from GitHub Releases on launch).
 
+---
 This repository only hosts release builds; the game source is not published.
