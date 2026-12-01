@@ -1,18 +1,17 @@
 # Apex GT3 Racing
 
-GT3, Hypercar & Prototype circuit racing simulation for Windows (**v3.0.0 — APEX OVERDRIVE**). Download the latest build from [Releases](../../releases).
+GT3, Hypercar & Prototype circuit racing simulation for Windows (**v3.1.0 — WORLD ARCHITECT**). Download the latest build from [Releases](../../releases).
 
-## What's New in v3.0.0 — APEX OVERDRIVE
-- **22-Car Roster & 3D Vehicle Overhaul**:
-  - **5 Rarity Tiers** (`Common` -> `Rare` -> `Epic` -> `Legendary` -> `Apex Mythic`) & **3 Competitive Classes** (`GT3`, `HYPERCAR`, `APEX MYTHIC`).
-  - **10 New Machines**: 3 GT3 Evos (`Tempest R8 Evo`, `Corsair GT3 Evo`, `Nemesis F6 Evo`), 4 Le Mans Hypercars (`Valkyra 499 LMH`, `Solaris 963 LMDh`, `Zenith V12 LMH`, `Aether 010 LMH`), and 3 Apex Mythic Prototypes (`Hyperion V12 AMR`, `Valhalla Apex-R`, `Sovereign Zero-Zero`).
-  - **3 New 3D Chassis Archetypes** (`gt3_evo`, `lmh_hypercar`, `track_mythic`), 2 new alloy rim styles (`Aero Turbofan`, `Deep Forged Y-Spoke`), 3 exotic paint finishes (`Forged Carbon`, `Chameleon`, `Liquid Chrome`), dynamic `ActiveWing` (Airbrake / DRS), and titanium downshift exhaust flames.
-- **Apex Car Vault (Gacha) & 5-Act 3D Cutscenes**:
-  - Unlock cars using **CR** and **Spin Tickets** earned cleanly from Ranked, Unrated, Cups, Time Trial, and Career races.
-  - **3 Crate Banners** (`Apex Standard Crate`, `Le Mans Hypercar Vault`, `Apex Mythic Prototype`), soft + hard pity counters (`5 / 15 / 35`), duplicate scrap CR refunds, Direct Forge in Garage, and **5-act 3D reveal cutscenes** with soft Fresnel beam lighting, orbital plasma rings, particle sparks, and tier-upgrade fake-out reveals.
-- **3D Map Overhaul & Iconic Hero Landmarks (All 12 Circuits)**:
-  - Upgraded **Pit Complex** (cantilevered awning + LED light bars, 4-story glass Race Control Tower, 18 m `"S/F"` Timing Pylon, Warren-truss Start/Finish gantry, Paddock Team Transporters), **Grandstands 2.0** (truss roof ribs, windbreaks, LED Jumbotrons, flagpoles), **Warren-Truss Glass Footbridges**, elevated **Marshal Towers**, and trackside rock MultiMeshes.
-  - Unique **Hero Landmarks** on every circuit: Le Mans **Giant Tire Arch Bridge** & rotating **Illuminated Ferris Wheel**, Nürburgring **Medieval Hilltop Keep** & **Eifel Telemetry Mast**, Long Beach **Convention Rotunda Dome** & **Downtown Skyline**, Porto Azzurro **Harbour Lighthouse**, Sebring **WWII Airfield Control Tower & Quonset Hangars**, Spa & Ardenwald **Horizon Wind Turbines**, Dune Valley **Solar Twist Spire**, High Speed Ring **Speedbowl Sky-Saucer**, and more.
+## What's New in v3.1.0 — WORLD ARCHITECT
+- **Deep 3D Map Models & Procedural Architecture Overhaul (All 12 Circuits)**:
+  - Rebuilt procedural PBR materials & shaders (`track_structure`, `track_building`, `track_foliage`, `track_terrain`) adding mortared ashlar stonework, curtain-wall glass reflections, architectural trims, multi-species foliage (`conifer`, `oak`, `cypress`, `stone pine`, `coastal palm`), trackside bushes, paddock vehicles, TV broadcast OB trucks, corner braking chevrons, and floodlit buttressed grandstands.
+  - Upgraded **Hero Landmarks 2.0** across all 12 circuits: Nürburgring Hilltop Ashlar Fortress & Eifel Village Cottages, Le Mans 20-segment Tire Arch Bridge & Illuminated 24H Ferris Wheel, Long Beach 12-Tower Reflective Glass Skyline & Convention Rotunda, Porto Azzurro Candy-Striped Stone Lighthouse & Marina Yachts, Sebring WWII Airfield Tower & Twin Hangars with vintage aircraft, Dune Valley 64m Twisted Solar Spire & Oasis, and more.
+- **22 Bespoke Per-Car Realistic Cockpits**:
+  - Every car in the 22-car roster now features a distinct interior architecture (`gt3_front_gt`, `gt3_mid_italian`, `gt3_evo_track`, `lmh_hypercar`, `apex_mythic`), custom steering wheel (`0..5`: Rectangular GT3, Round Suede, Open Yoke, Flat-Bottom Italian D-Wheel with tricolore crest & Manettino, LMH Butterfly with thumb encoders, and Mythic Forged-Carbon Skeleton), 5 DashDisplay HUD themes, Forged Carbon / Alcantara / 2x2 Twill shaders, custom roll cages, FIA driver window safety nets, team windscreen sunstrips, and smoked optical HUD combiners on Mythic prototypes.
+- **Photorealistic Rain Windscreen**:
+  - Aerodynamic speed-driven stick-slip curved teardrop rivulets with trailing micro-beads, organic surface-tension raindrops, convex optical lens refraction with dark upper TIR rim & lower caustic glints, active pushed-water meniscus ridge along the sweeping wiper blade, and crisp swept clarity vs frosted wet haze outside the wiper arc.
+- **Promo Showcase Trailer**:
+  - Attached directly in Releases (`ApexGT3_v31_Trailer_1080p.mp4` — 1080p Vulkan Forward+ showcase of all circuits, bespoke cockpits, heavy rain physics, and Mythic Car Vault reveals).
 
 Unzip `ApexGT3-public.zip` and run `ApexGT3.exe` (auto-updates from GitHub Releases on launch).
 
