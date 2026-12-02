@@ -2,19 +2,26 @@
 
 Competitive GT3, LMH/LMDh & Prototype sim-cade endurance racing built in Godot 4 Vulkan Forward+.
 
-## Latest Release: v3.3.0 — VISUAL OVERHAUL: VAULT, CARS, TRACKS & COCKPIT RAIN
+## Latest Release: v3.4.0 — REALISM UPDATE: REAL SKIES, SURFACES & CROWDS
 
-- **Car Vault Reveal Rebuilt**:
-  - Bevelled armour pod with carbon panels, brushed steel and a cut-gem lock core; real 3D faceted crystals, glossy hex floor, haze and light shafts. Runs about 20% faster than before on low/medium settings.
-- **Car Models**:
-  - Deeper gloss paint with reflections that flow over the bodywork, clean forged carbon, sharper details; side race numbers on 7 hypercars/mythics are no longer hidden by the scoops. Extra body smoothness and real louvres on high settings.
-- **Tracks**:
-  - Animated crowd with waving fans and Mexican waves, grandstands with stairs and glass railings, denser trees, hazy distant hills, real corrugated barriers and team-coloured pit garage shutters.
-- **Cockpit Rain on Real Glass**:
-  - Raindrops now sit on the actual windscreen and side windows and refract the world behind them, get pushed up by airflow at speed, are cleared by the wiper sweep, and glow with the lights of cars ahead.
-  - Fixed: glaring red cabin roof strip, and spray turning the whole cockpit grey when following another car closely.
-- **Automatic Graphics Preset**:
-  - On first launch the game reads your GPU and RAM and picks a suitable graphics preset (older Intel iGPU = lowest, Iris Xe = medium, RTX 30/40/50 or RX 6000+ = ultra). Change it anytime in Settings.
+- **Photographed Surfaces**:
+  - Asphalt, grass, gravel, sand, concrete walls and pit buildings now use real scanned PBR textures (CC0, Poly Haven), blended with the existing wetness, puddles and rain ripples.
+- **Real HDRI Skies**:
+  - Photographed skies for midday, golden hour, dusk and overcast rain light the whole scene; dusk glows pink and orange, rain keeps layered storm clouds.
+  - Car paint now reflects the real sky and clouds.
+- **Distant Terrain**:
+  - Hills around every circuit read as green-brown vegetated terrain with soft aerial haze.
+- **Crowds & Pit Crews**:
+  - Spectators wear realistic clothing with visible heads, caps and sunglasses, mixed standing/seated and empty seats.
+  - Pit crews wear team overalls, white helmets with visors and black gloves.
+- **Track Wear**:
+  - Rubbered racing line, lock-up skid streaks into braking zones, sealed cracks, off-line marbles and standing water along the kerbs in rain.
+- **Cars**:
+  - More sculpted bodies: flared arches, waisted flanks, crowned bonnets.
+  - Tyre sidewalls show brand and size; wet tracks reveal tread grooves.
+  - Finer, clearly visible raindrop beads on the cockpit glass that streak with airflow at speed.
+- **Performance**:
+  - All new effects scale with the graphics preset; low and ultra-low run as fast as before.
 
 ## Download & Play (Windows x64)
 
