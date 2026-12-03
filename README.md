@@ -1,31 +1,22 @@
 # Apex GT3 Racing
 
-Competitive GT3, LMH/LMDh & Prototype sim-cade endurance racing built in Godot 4 Vulkan Forward+.
+GT3 endurance racing built in Godot 4 (Vulkan Forward+).
 
-## Latest Release: v3.4.0 — REALISM UPDATE: REAL SKIES, SURFACES & CROWDS
+## Latest release: v3.5.0, Livery & Pit Lane
 
-- **Photographed Surfaces**:
-  - Asphalt, grass, gravel, sand, concrete walls and pit buildings now use real scanned PBR textures (CC0, Poly Haven), blended with the existing wetness, puddles and rain ripples.
-- **Real HDRI Skies**:
-  - Photographed skies for midday, golden hour, dusk and overcast rain light the whole scene; dusk glows pink and orange, rain keeps layered storm clouds.
-  - Car paint now reflects the real sky and clouds.
-- **Distant Terrain**:
-  - Hills around every circuit read as green-brown vegetated terrain with soft aerial haze.
-- **Crowds & Pit Crews**:
-  - Spectators wear realistic clothing with visible heads, caps and sunglasses, mixed standing/seated and empty seats.
-  - Pit crews wear team overalls, white helmets with visors and black gloves.
-- **Track Wear**:
-  - Rubbered racing line, lock-up skid streaks into braking zones, sealed cracks, off-line marbles and standing water along the kerbs in rain.
-- **Cars**:
-  - More sculpted bodies: flared arches, waisted flanks, crowned bonnets.
-  - Tyre sidewalls show brand and size; wet tracks reveal tread grooves.
-  - Finer, clearly visible raindrop beads on the cockpit glass that streak with airflow at speed.
-- **Performance**:
-  - All new effects scale with the graphics preset; low and ultra-low run as fast as before.
+- **New interface**: every screen and the in-race HUD redesigned around car liveries, door number boards and pit-lane markings. Accent colours follow your selected car, the Archivo typeface is used throughout, and screens change with a livery-band wipe.
+- **Real trees and light**: sculpted tree models replace flat cards, with a new sky and golden-hour lighting.
+- **Recorded engines**: engine sound is built from real recordings instead of a synth.
+- **Dirt, wet and smoke**: cars pick up grime and brake dust lap after lap, rain beads run across the paint, and lock-ups leave a continuous tyre-smoke plume.
+- **Sculpted car bodies**: redrawn flanks, fenders and noses, and the GLB cars now share the game's paint shaders.
+- **Full pit crew**: a new crew with wheel guns, lollipop and fuel rig.
+- **Broadcast cameras, shake and motion blur**: TV-style trackside replay cameras, camera shake at speed, and motion blur (can be turned off in Settings).
+- **LED screens and sponsor boards** around the track.
+- **Trailer**: `ApexGT3_v35_Trailer_1080p.mp4` is attached to the release.
 
-## Download & Play (Windows x64)
+## Download and play (Windows x64)
 
-Unzip `ApexGT3-public.zip` and run `ApexGT3.exe` (auto-updates from GitHub Releases on launch).
+Unzip `ApexGT3-public.zip` and run `ApexGT3.exe`. The game updates itself from GitHub Releases on launch.
 
 ---
-This repository only hosts release builds; the game source is not published.
+This repository only hosts release builds. The game source is not published.
