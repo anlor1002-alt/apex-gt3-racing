@@ -2,7 +2,11 @@
 
 GT3 endurance racing built in Godot 4 (Vulkan Forward+).
 
-## Latest release: v3.6.0, Race Weekend
+## Latest release: v3.6.1, security update
+
+v3.6.1 hardens the game files against tampering and extraction. Gameplay is the same as v3.6.0, and your saves carry over.
+
+## v3.6.0, Race Weekend
 
 - **Faster graphics**: Ultra runs about two to four times faster on integrated GPUs, night tracks lost their grey patches, and there is a new studio showroom for your car.
 - **Driving feel**: three assist profiles (Easy, GT, Pro), kerbs you can feel in the car and on the controller, body roll and pitch under braking and cornering.
